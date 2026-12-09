@@ -3,3 +3,17 @@ body{
     color : white;
 
 }
+
+.module-card{
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+
+}
+
+.module-card{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20 px;
+}
