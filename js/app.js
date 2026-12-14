@@ -34,7 +34,7 @@ function updateGreeting() {
         greeting = "Good evening";
     }
 
-    document.getElementById("greeting").textContent = `$(greeting);}
+    document.getElementById("greeting").textContent = $(greeting);}
     }
 
 updateGreeting();
