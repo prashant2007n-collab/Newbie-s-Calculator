@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 
+
 <head>
     <link rel="stylesheet" href = "css/style.css">
 
@@ -33,9 +34,6 @@
                 <p id="date">Loading date...</p>
             </div>
             <p>Everthing you need, in one place.</p>
-
-
-            <div class="modules-grid">
                 <section class="task-section">
                     <h2>Quick Tasks</h2>
                     <div class="task-input">
@@ -51,6 +49,9 @@
 
                     <ul id="taskList"></ul>
                 </section>
+
+            <div class="modules-grid">
+
 
                 <div class="module-card">
                     <h3>My Tasks</h3>
@@ -77,13 +78,29 @@
                     <button>Open</button>
                
                 </div>
+            </div>  
+        </section>
+
+        <section id="focus-timer">
+            <h2>Focus Timer</h2>
+            <div class="timer-container">
+                <h1 id="timer">25:00</h1>
+
+                <p id="timer-status">Ready to focus?</p>
+
+                <div class="timer-buttons">
+                    <button id="startBtn">Start</button>
+                    <button id="pauseBtn">Pause</button>
+                    <button id="resetBtn">Reset</button>
+                </div>
+
+                <div class="timer-modes">
+                    <button id="focusBtn">Focus</button>
+                    <button id="breakBtn">Short Break</button>
+                </div>
 
             </div>
-            
-            
 
-
-            
         </section>
     </main>
     <script src="js/app.js"></script>

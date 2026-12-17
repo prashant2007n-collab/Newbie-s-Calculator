@@ -35,6 +35,42 @@ function updateGreeting() {
     }
 
     document.getElementById("greeting").textContent = $(greeting);}
-    }
 
 updateGreeting();
+
+let timeLeft = 25*60;
+let timerInterval = null;
+
+function displayTime() {
+    const minutes = Math.floor(timeLeft / 60);
+    const seconds = timeLeft % 60;
+
+    document.getElementById("timer").textContent = 
+    `$`{minutes}:${String(seconds).padStart(2, "0")};
+}
+
+displayTime();
+
+function startTimer() {
+
+    if (timerInterval) !== null {
+        return;
+    }
+
+    timerInterval = setInterval(function() {
+        
+        if (timeLeft > 0) {
+            timeLeft--;
+            displayTime();
+        }
+        else {
+            clearInterval(timerInterval);
+            timerInterval = null;
+
+            document.getElementById("time-status").textContent=
+            "Session completed! 🎉";
+        }
+    },1000);
+}
+
+document.getElementById("startBtn").addEventListener("click", startTimer);
